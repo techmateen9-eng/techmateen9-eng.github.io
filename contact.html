@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us | AI ToolVibes</title>
+
+  <meta
+    name="description"
+    content="Contact AI ToolVibes for website support, listing corrections, business inquiries and tool submission questions."
+  >
+  <link rel="canonical" href="https://aitoolvibes.com/contact.html">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+  <style>
+    * { box-sizing: border-box; }
+
+    :root {
+      color-scheme: light;
+      --bg: #f8fafc;
+      --panel: #ffffff;
+      --text: #172033;
+      --muted: #475569;
+      --border: #dbe2ea;
+      --link: #4338ca;
+    }
+
+    html.dark {
+      color-scheme: dark;
+      --bg: #0f172a;
+      --panel: #1e293b;
+      --text: #f1f5f9;
+      --muted: #cbd5e1;
+      --border: #334155;
+      --link: #c4b5fd;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Arial, sans-serif;
+      line-height: 1.75;
+    }
+
+    a { color: var(--link); }
+
+    header {
+      padding: 18px max(20px, 5%);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .brand {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 21px;
+      font-weight: 800;
+    }
+
+    main {
+      width: min(960px, calc(100% - 32px));
+      margin: 40px auto 60px;
+    }
+
+    h1 {
+      font-size: clamp(30px, 5vw, 42px);
+      line-height: 1.2;
+      margin: 0 0 16px;
+    }
+
+    h2 {
+      margin-top: 0;
+      font-size: 22px;
+    }
+
+    p, address, li { color: var(--muted); }
+
+    address { font-style: normal; }
+
+    .intro { max-width: 720px; margin-bottom: 28px; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      min-width: 0;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px;
+      overflow-wrap: anywhere;
+    }
+
+    .wide { grid-column: 1 / -1; }
+
+    .button {
+      display: inline-block;
+      padding: 11px 18px;
+      margin: 8px 8px 0 0;
+      background: #4f46e5;
+      color: white;
+      border-radius: 9px;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .button:hover { background: #4338ca; }
+
+    footer {
+      padding: 24px 16px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 650px) {
+      .grid { grid-template-columns: 1fr; }
+      .card { padding: 22px; }
+    }
+  </style>
+
+  <script>
+    try {
+      const preference = localStorage.getItem("aitoolvibes-theme");
+      document.documentElement.classList.toggle(
+        "dark",
+        preference !== "light"
+      );
+    } catch {
+      document.documentElement.classList.add("dark");
+    }
+  </script>
+</head>
+
+<body>
+  <header>
+    <a class="brand" href="/">AI ToolVibes</a>
+    <a href="/">← Back to Directory</a>
+  </header>
+
+  <main>
+    <h1>Contact Us</h1>
+
+    <p class="intro">
+      Have a question about AI ToolVibes, need a listing corrected,
+      or want to discuss a business opportunity? Contact us using
+      the details below.
+    </p>
+
+    <div class="grid">
+      <section class="card">
+        <h2>Get in Touch</h2>
+
+        <p>
+          <strong>Email</strong><br>
+          <a href="mailto:info@aitoolvibes.com">
+            info@aitoolvibes.com
+          </a>
+        </p>
+
+        <p>
+          <strong>Phone</strong><br>
+          <a href="tel:+923075562803">+92 307 5562803</a>
+        </p>
+
+        <a
+          class="button"
+          href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=info%40aitoolvibes.com&amp;su=AI%20ToolVibes%20Inquiry"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Email via Gmail
+        </a>
+
+        <a class="button" href="tel:+923075562803">
+          Call Us
+        </a>
+      </section>
+
+      <section class="card">
+        <h2>Business Information</h2>
+
+        <p><strong>Sevensol Technologies Pvt Ltd</strong></p>
+
+        <address>
+          Office No. 9–12, First Floor,<br>
+          National Business Center,<br>
+          Murree Road, Shamsabad,<br>
+          Rawalpindi, Pakistan.
+        </address>
+
+        <p>
+          Company website:
+          <a
+            href="https://sevensol.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            sevensol.com
+          </a>
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Listing Corrections and Support</h2>
+
+        <p>
+          For outdated details, broken links or concerns about a
+          listing, email us with:
+        </p>
+
+        <ul>
+          <li>The tool name and its AI ToolVibes listing URL.</li>
+          <li>A description of the issue or requested correction.</li>
+          <li>A supporting official link or relevant screenshot.</li>
+        </ul>
+
+        <p>
+          Please do not send passwords, API keys or payment
+          credentials.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Add Your Tool</h2>
+
+        <p>
+          To suggest a tool, open the directory and select the
+          plus (+) button beside the theme control.
+        </p>
+
+        <p>
+          Submissions are reviewed before publication.
+          Submission does not guarantee approval.
+        </p>
+
+        <a class="button" href="/#add-your-tool">
+          Go to Directory
+        </a>
+      </section>
+
+      <section class="card wide">
+        <h2>Business Inquiries and Complaints</h2>
+
+        <p>
+          For partnerships, advertising inquiries or complaints,
+          email info@aitoolvibes.com. Include your name,
+          reply email and the information needed to understand
+          your request.
+        </p>
+
+        <p>
+          If following up on an existing request, reply to the
+          same email thread so we can keep the context together.
+        </p>
+
+        <p>
+          Read our
+          <a href="/privacy.html">Privacy Policy</a>
+          and
+          <a href="/terms.html">Terms &amp; Conditions</a>.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 AI ToolVibes ·
+    Developed &amp; Maintained by
+    <a
+      href="https://sevensol.com/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Sevensol Technologies Pvt Ltd
+    </a>
+  </footer>
+</body>
+</html>
